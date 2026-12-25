@@ -1,0 +1,10 @@
+{
+  // Cloudflare bouwt vanuit de hoofdmap van deze repository. De opslag zelf staat in opslag/.
+  // Er staat geen database_id: Cloudflare maakt de database zelf aan bij de eerste keer.
+  "name": "monster-math",
+  "main": "opslag/src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "observability": { "enabled": false },
+  "d1_databases": [{ "binding": "DB", "database_name": "aan-tafel" }]
+}
