@@ -4,6 +4,7 @@ Updates voor het rekenspel "Aan tafel!". De app op de tablet kijkt hier bij het 
 
 - `update.json`: nummer, controlegetal en handtekening van de nieuwste versie
 - `spel-*.pck`: het spel zelf, gemaakt met Godot 4.8
+- `aan-tafel-*.apk`: de app voor Android, eenmalig te installeren
 
 De app opent alleen versies met een geldige handtekening. Er staan hier geen gegevens van spelers.
 
