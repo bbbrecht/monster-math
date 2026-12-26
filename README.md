@@ -1,10 +1,10 @@
-# Aan tafel!
+# Monster Math
 
-Updates voor het rekenspel "Aan tafel!". De app op de tablet kijkt hier bij het openen of er een nieuwe versie is.
+Updates voor het rekenspel "Monster Math". De app op de tablet kijkt hier bij het openen of er een nieuwe versie is.
 
 - `update.json`: nummer, controlegetal en handtekening van de nieuwste versie
 - `spel-*.pck`: het spel zelf, gemaakt met Godot 4.8
-- `aan-tafel-*.apk`: de app voor Android, eenmalig te installeren
+- `monster-math-*.apk`: de app voor Android, eenmalig te installeren
 
 De app opent alleen versies met een geldige handtekening. Er staan hier geen gegevens van spelers.
 
